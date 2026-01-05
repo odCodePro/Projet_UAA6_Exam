@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Projet_UAA6_Exam.Test/Projet_UAA6_Exam.Test.csproj" />
+  <Project Path="Projet_UAA6_Exam/Projet_UAA6_Exam.csproj" />
+</Solution>
